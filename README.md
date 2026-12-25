@@ -1,3 +1,3 @@
 hey 👋, i'm thomaz
-- prev @ [netic](https://www.netic.ai/)
-- @ usc
+- prev @ [pltr](https://www.palantir.com/), [netic](https://www.netic.ai/)
+- sometimes @ usc
